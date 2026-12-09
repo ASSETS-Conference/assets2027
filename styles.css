@@ -1872,6 +1872,12 @@ ul.committee-members .members-name {
   width: 18.5rem;
 }
 
+/* Groups of exactly 4 people: 2 + 2 instead of 3 + 1 (row capped at two photos plus the gap) */
+.committee-page ul.committee-members:has(> li:nth-child(4):last-child) {
+  max-width: calc(2 * 18.5rem + 1.5rem);
+  margin-inline: auto;
+}
+
 /* Photo outline in the header colour, darker than the page background */
 .committee-page ul.committee-members img,
 .committee-page .img-placeholder {
